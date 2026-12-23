@@ -1,0 +1,49 @@
+---
+titulo: "Lei Ordinária nº 2.508, de 20 de outubro de 2016"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "2508"
+data: "2016-10-20"
+municipio: "Votorantim"
+uf: "SP"
+codigo_ibge: "3557006"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.votorantim.sp.leg.br/norma/3155"
+fonte_texto: "https://sapl.votorantim.sp.leg.br/media/sapl/public/normajuridica/2016/3155/3155_texto_integral.pdf"
+sha256_fonte: "58052fd42a9d6883173297fe9cc38ccdca86379b97b2f17367d9925b4a635def"
+sha256_texto: "f644e742913186f4b79270a948c6d5bb93e4da6b20968ef3d6b6a54c0e7b941f"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 2.508, de 20 de outubro de 2016
+
+Prefeitura Municipal de Votorantim “Capital do Cimento” Estado de São Paulo
+
+LEI ORDINÁRIA N.º 2508, DE 20 DE OUTUBRO DE 2016.
+
+Dispõe sobre a abertura de crédito adicional especial e dá outras providencias.
+
+ERINALDO ALVES DA SILVA, PREFEITO DO MUNICÍPIO DE VOTORANTIM, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E COM FUNDAMENTO NO ARTIGO 42 DA LEI FEDERAL Nº 4320, DE 17 DE MARÇO DE 1964, FAZ SABER QUE A CÂMARA MUNICIPAL APROVOU E ELE SANCIONA E PROMULGA A SEGUINTE LEI:
+
+**Art. 1.º** Fica aberto na Prefeitura Municipal de Votorantim, crédito adicional especial no valor de R$ 100.000,00 (cem mil reais), na seguinte dotação do orçamento vigente:
+
+Secretaria da Cidadania e Geração de Renda Outros serviços de terceiros – Pessoa Jurídica 02.13.30.08.244.0005.2.139.3.3.90.39 ............R$ 100.000,00 F.R. 02 – Transferências e Convênios Estaduais
+
+**Art. 2.º** A cobertura do crédito adicional especial no valor de R$ 100.000,00 (cem mil reais), previsto no artigo 1º desta Lei, será processada mediante a utilização de anulação parcial de dotação da seguinte verba:
+
+Secretaria da Cidadania e Geração de Renda Outros serviços de terceiros – Pessoa Jurídica 02.13.22.08.244.0005.2.087.3.3.90.39 0045..........R$ 100.000,00 F.R. 02 – Transferências e Convênios Estaduais
+
+**Art. 3.º** O Crédito adicional especial, objeto desta Lei, passa a compor o Plano Plurianual vigente nos exercícios de 2014 a 2017 e a Lei de Diretrizes Orçamentarias do exercício de 2016.
+
+**Art. 4.º** As despesas decorrentes com a execução desta Lei correrão por conta de verbas próprias consignadas no Orçamento.
+
+**Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE VOTORANTIM, em 20 de outubro de 2.016 – LII ANO DE EMANCIPAÇÃO.
+
+ERINALDO ALVES DA SILVA PREFEITO MUNICIPAL
+
+Publicada no átrio da Secretaria de Administração da Prefeitura Municipal de Votorantim, na data supra.
+
+JOSÉ HENRIQUE LEITE SANTOS DA SILVA SECRETÁRIO DE ADMINISTRAÇÃO
+
