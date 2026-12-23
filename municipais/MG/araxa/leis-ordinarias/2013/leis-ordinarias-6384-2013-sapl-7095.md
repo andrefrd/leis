@@ -1,0 +1,45 @@
+---
+titulo: "Lei nº 6.384, de 10 de maio de 2013"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "6384"
+data: "2013-05-10"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Obs: página fim 6A"
+fonte: "https://sapl.araxa.mg.leg.br/norma/7095"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/2013/7095/7095_texto_integral.pdf"
+sha256_fonte: "2669eac040be3be6f6474136cf03b27b8a3c236a05c426f3ccab05309974e4b9"
+sha256_texto: "45e818151e6170ab2416a7161f1ef912ca96113d1840b20f4f8c2944abd3434f"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 6.384, de 10 de maio de 2013
+
+CÂMARA MUNICIPAL DE ARAXÁ - ESTADO DE MINAS GERAIS
+
+CÂMARA MUNICIPAL DE ARAXÁ - ESTADO DE MINAS GERAIS
+
+Lei nº 6.384 de 10 de Maio de 2013
+
+Autoriza a assinatura de Convênio e dá outras providências.
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus aprova e eu, Prefeito sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** – Fica o Município de Araxá autorizado a firmar Convênio com a Casa de Nazaré, CNPJ nº 16.911.117/0001-67, reconhecida com Utilidade Pública pela Lei nº 873 de 06/10/1964, no sentido de conceder-lhe uma subvenção social no valor R$15.000,00 (quinze mil reais), a serem pagos em parcela única no ato da assinatura do termo de convênio, a fim de que esta possa pagar pessoal qualificado e custear demais despesas de manutenção, necessárias ao funcionamento da instituição.
+
+**Art. 2º** – O referido Convênio passará a ser parte integrante desta Lei.
+
+**Art. 3º** – Para fazer face às despesas decorrentes da presente Lei, serão utilizados recursos consignados no orçamento vigente sob a ficha número 132.
+
+**Art. 4º** – Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Casa da Cidadania em 10 de Maio de 2013.
+
+Dr. Jeová Moreira da Costa Prefeito Municipal de Araxá
+
+JORGE DE BORBA LIMA Secretário Municipal de Planejamento e Gestão
+
+Av. Joao Paulo II, 1200 - Guilhermina Vieira Chaer 38184-122, Araxa-MG Telefone (34)3612-6900 camara@camaraaraxa.mg.gov.br
+

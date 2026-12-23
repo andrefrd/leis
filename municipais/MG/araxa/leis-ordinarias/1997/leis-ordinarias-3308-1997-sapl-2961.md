@@ -1,0 +1,41 @@
+---
+titulo: "Lei nº 3.308, de 26 de setembro de 1997"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "3308"
+data: "1997-09-26"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Projeto de Lei 118/97"
+fonte: "https://sapl.araxa.mg.leg.br/norma/2961"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/1997/2961/2961_texto_integral.pdf"
+sha256_fonte: "830eea492b0b2feb42e25d6d3517a5b2213f0fa6d1dcf514c8d1104e09d3ed55"
+sha256_texto: "fbb7d77200f2eb0c02a9a0024f5e21a557704734d6992e4bf04053cab2883223"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 3.308, de 26 de setembro de 1997
+
+CÂMARA MUNICIPAL DE ARAXÁ -ESTADO DE MINAS GERAIS
+
+LEI Nº 3.308 – DE 26 DE SETEMBRO DE 1997
+
+Dispõe sobre denominação de Via Pública
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus aprova e eu, Prefeito, sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** – Passa a denominar-se Rua ODETE CAMPOS REIS, a Rua “Q”, no Bairro Francisco Duarte, nesta cidade.
+
+**Art. 2º** – O Sr. Prefeito mandará afixar placa denominativa em locais próprios.
+
+**Art. 3º** – Revogam-se as disposições em contrário, entrando esta Lei em vigor na data de sua publicação.
+
+EUSTÁQUIO DE LIMA Prefeito Municipal de Araxá
+
+Francisco Lamartine Leitão Júnior
+
+Edson Porfírio Ferreira
+
+Pça.: Coronel Adolfo, n° 09 Centro, Cep 38183-085 Fone/Fax: (34)3662-3040 .
+

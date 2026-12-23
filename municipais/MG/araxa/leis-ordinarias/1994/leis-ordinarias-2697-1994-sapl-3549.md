@@ -1,0 +1,51 @@
+---
+titulo: "Lei nº 2.697, de 16 de março de 1994"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "2697"
+data: "1994-03-16"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Projeto de Lei 29/94"
+fonte: "https://sapl.araxa.mg.leg.br/norma/3549"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/1994/3549/3549_texto_integral.pdf"
+sha256_fonte: "38c4ed9f56542f5dedade726f0c84c10fde49392383ef3367d81ded1eeec111a"
+sha256_texto: "1379370a7895ef03a6872a9c908c8d8062169bb8d420dbc4218ad3fe4dbf6f95"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 2.697, de 16 de março de 1994
+
+CÂMARA MUNICIPAL DE ARAXÁ -ESTADO DE MINAS GERAIS
+
+LEI Nº 2.697
+
+Autoriza a abertura de Crédito Suplementar.
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus decreta e eu, Prefeito sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** - Fica aberto o Crédito Suplementar no valor de CR$2.000.000,00 (dois milhões de cruzeiros reais) à dotação orçamentária abaixo discriminada:
+
+1330 – SECRETARIA MUNICIPAL DE OBRAS E SER. PÚBLICOS
+
+1330.10070212.055 – Operacionalização das atividades da Secretaria – CR$2.000.000,00 4120.00.10 – Equipamentos e Material Permanente – CR$2.000.000,00
+
+**Art. 2º** - Para ocorrer ao disposto no artigo anterior será utilizado até o valor do crédito cogitado, a dotação orçamentária abaixo discriminada:
+
+9999 – RESERVA DE CONTINGÊNCIA
+
+99999999.999 – Reserva de Contingência – CR$2.000.000,00 9999.10 – Reserva de Contingência – CR$2.000.000,00
+
+**Art. 3º** - Revogadas as disposições em contrário, entra esta Lei em vigor na data de sua publicação.
+
+Prefeitura Municipal de Araxá, em 16 de março de 1994.
+
+DR. JEOVÁ MOREIRA DA COSTA Prefeito Municipal
+
+DR. JOSÉ SEBASTIÃO CHEIR DIB Procurador Geral do Município
+
+JOSÉ CLEMENTINO DOS SANTOS Secretário Municipal de Fazenda
+
+Pça.: Coronel Adolfo, n° 09 Centro, Cep 38183-085 Fone/Fax: (34)3662-3040 .
+

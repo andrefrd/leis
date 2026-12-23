@@ -1,0 +1,43 @@
+---
+titulo: "Lei nº 3.027, de 21 de agosto de 1995"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "3027"
+data: "1995-08-21"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Projeto de Lei 134/95"
+fonte: "https://sapl.araxa.mg.leg.br/norma/3237"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/1995/3237/3237_texto_integral.pdf"
+sha256_fonte: "68b4c19f8860786ea66d4cef91c4f11e1b24b8ca0e3125e3cf980379df1f9193"
+sha256_texto: "78ff642a79f5ee2d21e6f9b0d2980b9d583b85d1d4e3eb77114d60d1603b6457"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 3.027, de 21 de agosto de 1995
+
+CÂMARA MUNICIPAL DE ARAXÁ -ESTADO DE MINAS GERAIS
+
+LEI Nº 3027
+
+Dispõe sobre denominação de Via Pública
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus Decreta e eu, Prefeito, sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** – Passa a denominar-se RUA RUFINO DE MOURA BORGES, a Rua Cinco, do Bairro Pão de Açúcar, nesta cidade.
+
+**Art. 2º** – O Sr. Prefeito mandará afixar placas denominativas em locais próprios.
+
+**Art. 3º** – Revogam-se as disposições em contraŕio, esta Lei entra em vigor na data de sua publicação.
+
+Prefeitura Municipal de Araxá, em 21 de agosto de 1995.
+
+Dr. JEOVÁ MOREIRA DA COSTA Prefeito Municipal de Araxá
+
+Dr. JOSÉ SEBASTIÃO CHEIR DIB Procurador Geral do Município
+
+JORGE DE BORBA LIMA Secretário Municipal de Administração
+
+Pça.: Coronel Adolfo, n° 09 Centro, Cep 38183-085 Fone/Fax: (34)3662-3040 .
+
