@@ -1,0 +1,37 @@
+---
+titulo: "Lei Ordinária nº 1.562, de 12 de maio de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1562"
+data: "1980-05-12"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; Transformado na Lei Nº1.562 de 12/05/1980."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/5283"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/5283/5283_texto_integral.pdf"
+sha256_fonte: "3899ffe901a1c88341ffa48345c820682b80b2ef2fcc48af7378fd3216ff9b90"
+sha256_texto: "514fa84b4dbd91cc027beb39fb20a815593fb69016c51d3b18a57eda1e6cc7b7"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.562, de 12 de maio de 1980
+
+LEI N.: 01562
+
+AUTORIZA DOACAO DE TELEFONE.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - AUTORIZA-SE O EXECUTIVO A DOAR AO QUARTEL DE POLICIA MILITAR DE MINAS GERAIS, NESTA CIDADE, O USO E OS DIREITOS DO TELEFONE 221-4466, JA INS- TALADO NAQUELE ORGAO.
+
+ART.2 - AS TAXAS E DESPESAS DECORRENTES DO SERVICO CORRERAO POR CONTA DO BENEFICIARIO.
+
+ART.3 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO A PRESENTE
+
+LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 21 DE MAIO DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.55 DE 15/06/1980
+

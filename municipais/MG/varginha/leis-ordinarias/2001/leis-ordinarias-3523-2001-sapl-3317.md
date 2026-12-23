@@ -1,0 +1,43 @@
+---
+titulo: "Lei nº 3.523, de 11 de setembro de 2001"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "3523"
+data: "2001-09-11"
+municipio: "Varginha"
+uf: "MG"
+codigo_ibge: "3170701"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.varginha.mg.leg.br/norma/3317"
+fonte_texto: "https://sapl.varginha.mg.leg.br/media/sapl/public/normajuridica/2001/3317/lei3523-2001.pdf"
+sha256_fonte: "4976e91679a1d28706eec4fef633bbaa897279576fb8c1930cdd724c0895815e"
+sha256_texto: "1462492263b0e8aff305164e08392fdc6349839e853860bb0a3f5fbe4c1e4419"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 3.523, de 11 de setembro de 2001
+
+\RiVeç 4,3á r
+
+PREFEITURA DO MUNICÍPIO DE VARGINHA
+
+LEI N° 3.523
+
+DISPÕE SOBRE DENOMINAÇÃO DE LOGRADOURO PÚBLICO.
+
+O Povo do Município de Varainha, Estado de Minas Gerais, por seus representantes na Câmara Municipal, aprovou e eu, em seu nome, sanciono a seguinte Lei,
+
+**Art. 1°** - A atuai Rua "12" (doze), localizada no Bairro Padre Vítor, passará a denominar-se:
+
+"RUA JOÃO CIAUDTANO'
+
+**Art. 2°** - Esta Lei entra em vigor na data de sua pub=icação, revogadas as disposições em contrario. Mando, portanto, a todas as autoridades a quem o conhecimento e execução desta Lei E;ertencer, que a cumpram e a façam cumpr'r, tão inteiramente como nela se contém.
+
+Prefeitura Municipal de Várginha, 11 de setembro de 2001; 118 > da Emancipação Político- Administrativa do Município.
+
+04441111"
+
+MAURO EU TEIXEIRA PREFEITO MUNICIPAL
+
+PAULA ANDRÉA D E RIBEIRO SECRETÁRIA MUNICIPAL DE ADMINISTRAÇÃO
+

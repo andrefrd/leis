@@ -1,0 +1,43 @@
+---
+titulo: "Lei Ordinária nº 4.843, de 20 de junho de 2000"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "4843"
+data: "2000-06-20"
+municipio: "Teófilo Otoni"
+uf: "MG"
+codigo_ibge: "3168606"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.teofilootoni.mg.leg.br/norma/160"
+fonte_texto: "https://sapl.teofilootoni.mg.leg.br/media/sapl/public/normajuridica/2000/160/160_texto_integral.html"
+sha256_fonte: "3b2e6ee5b0327e4829d8cbde68fbf15515105bf64f38a6ade1e57d4ce9d7fee4"
+sha256_texto: "f4fe2afb47cd3f44f071b06392a0ed13ae342d6508fd5acb1e4e9c5a94f9b65a"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 4.843, de 20 de junho de 2000
+
+Lei nº 4.843
+
+Dispõe sobre a doação de imóvel que menciona.
+
+A Câmara Municipal de Teófilo Otoni aprova:
+
+**Art. 1º** - Fica o Poder Executivo Municipal autorizado a doar um terreno regular pertencente ao Patrimônio Público Municipal, situado em área residencial urbana, à Rua L, Quadra 09, Lote 17, Bairro Vila Betel, nesta Cidade, medindo 10,00m de testada para a referida rua; lado direito e lado esquerdo com 20,00m para terreno da doadora e fundos com 10,00m para terreno da doadora, totalizando uma área de 200,00 metros quadrados, à Sra. Diva Medeiros Lima, portadora da Carteira de Identidade M-3555658, residente e domiciliada à Av. Floriano Peixoto, 776, Bairro Manoel Pimenta, nesta Cidade.
+
+**Art. 2º** - O imóvel ora descrito no artigo anterior será utilizado para moradia da Donatária.
+
+**Art. 3º** - A Donatária não poderá transferir ou alienar o referido imóvel, objeto da doação, por um período de 15(quinze) anos.
+
+**Art. 4º** - As despesas decorrentes da execução desta lei correrão por conta da Donatária.
+
+**Art. 5º** - A presente lei entrará em vigor na data de sua publicação, desde que atendidas todas as disposições contidas na Lei nº 4.005/96, revogando-se as disposições em contrário.
+
+Câmara Municipal de Teófilo Otoni, 20 de junho de 2.000.
+
+Northon Neiva Diamantino
+
+Presidente da C. Municipal
+
+Autoria: Executivo Municipal
+

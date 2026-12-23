@@ -1,0 +1,43 @@
+---
+titulo: "Lei nº 8.108, de 03 de agosto de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "8108"
+data: "2023-08-03"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.araxa.mg.leg.br/norma/9023"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/2023/9023/lei_no_8.108.doc"
+sha256_fonte: "4d0e57b2a96806d3df57e5959a92a276b1ed553c6bb68eed819f7b4ee6a3fa2d"
+sha256_texto: "9b838f8138e6459013cc685e8b86558dd2f668d33c49952b28c473172ab8ae15"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 8.108, de 03 de agosto de 2023
+
+CÂMARA MUNICIPAL DE ARAXÁ - ESTADO DE MINAS GERAIS
+
+**LEI N.º 8.108 DE 03 DE AGOSTO DE 2023**
+
+**Autoriza o Poder Executivo a celebrar Termo de Fomento com a Associação de Assistência Social da Santa Casa de Misericórdia de Araxá.**
+
+**A CÂMARA MUNICIPAL DE ARAXÁ**, com a Graça de Deus aprova e eu, Prefeito, sanciono e promulgo a seguinte Lei:
+
+**Art. 1º.** Fica o **Município de Araxá** autorizado a firmar Termo de Fomento com a **Associação de Assistência Social da Santa Casa de Misericórdia de Araxá**, inscrita no CNPJ sob o nº 16.908.600/0001-92, no sentido de conceder-lhe auxílio no valor de R$ 50.000,00 (cinquenta mil reais) para implantação de placas fotovoltaicas em sua sede.
+
+**Art. 2º**. Para fazer face às despesas decorrentes da presente Lei, fica o Município de Araxá autorizado a abrir crédito especial no orçamento da Secretaria Municipal de Saúde, anulando parcialmente a Ficha nº 640.
+
+**Art. 3º.** Esta Lei entra em vigor na data de sua publicação.
+
+**RUBENS MAGELA DA SILVA**
+
+**Prefeito Municipal de Araxá**
+
+**Av. João Paulo II – nº 1200 – Guilhermina Vieira Chaer – Araxá-MG, CEP: 38184-122**
+
+**Fone/Fax: (34)3662-3040**
+
+**www.araxa.mg.leg.br**
+

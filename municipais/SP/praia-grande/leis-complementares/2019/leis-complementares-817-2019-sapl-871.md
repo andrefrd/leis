@@ -1,0 +1,301 @@
+---
+titulo: "Lei Complementar nº 817, de 10 de outubro de 2019"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar"
+numero: "817"
+data: "2019-10-10"
+municipio: "Praia Grande"
+uf: "SP"
+codigo_ibge: "3541000"
+versao_texto: "texto integral anexado no SAPL municipal; DEPARTAMENTO LEGISLATIVO \r\nSetor de Informática (MP)\r\nRegistrado no SAPL em: 19/11/2020"
+fonte: "https://sapl.praiagrande.sp.leg.br/norma/871"
+fonte_texto: "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/2019/871/lc_0817-2019.pdf"
+sha256_fonte: "4905cd8d6ce4255f8c0369b10ae89d382246580aa302334cbf32c5bc07301292"
+sha256_texto: "4c0172773b80f3f0f612351c2e7eca3b084bdcadef0c88fcdcb2245d525c3d69"
+baixado_em: "2026-10-22"
+---
+
+# Lei Complementar nº 817, de 10 de outubro de 2019
+
+Município da Estância Balneária de Praia Grande ESTADO DE SÃO PAULO
+
+Lei Complementar n° 817 De 10 de outubro de 2019.
+
+\*Trorroga, excepcionalmente, o prazo a que se refere o artigo 10 da Lei Complementar n° 779, de 05 de julho de 2018 e dá outras providências'\*
+
+O Prefeito do Município da Estância Balneária de Praia Grande, no uso das atribuições que lhe são conferidas por Lei,
+
+Faz saber que a Câmara Municipal, em sua Oitava Sessão Extraordinária, da Terceira Sessão Legislativa da Décima Segunda Legislatura, realizada em 08 de outubro de 2019, aprovou e ^ eu promulgo a seguinte Lei Complementar.
+
+**Art. 1°.** O ambulante, identificado no Anexo I desta Lei Complementar, aprovado no Curso de Capacitação, que deixou de solicitar a renovação da autorização para o exercício da atividade no prazo estabelecido pelo art. 10 da Lei Complementar n° 779, de 05 de julho de 2018, disporá até o último dia útil do mês de outubro deste ano para fazê-lo, excepcionalmente.
+
+**Parágrafo único.** O disposto no "caput" não dispensa o ambulante da comprovação das demais condições a que estiver sujeito para a renovação da sua autorização segundo a legislação municipal.
+
+Art. 2.® - As pessoas identificadas no Anexo II desta Lei Complementar, deverão comparecer nos dias 14 a 17 de outubro de 2019, às 19:00 horas, para participarem do Curso Capacitação para Ambulantes, em caráter excepcional com local e horário a ser divulgado pela Administração com a devida publicidade.
+
+W Art. 3°. Fica proibida a transferência da autorização para o exercício de ambulantes de que trata o art. 14, da Lei Complementar n° 779, de 05 de julho de 2018, para as pessoas identificadas nos Anexos I e II desta Lei Complementar, bem como para os ambulantes sorteados pelo período de 05 (cinco) anos a contar da publicação da presente Lei Complementar.
+
+Art. 4®. As despesas decorrentes com a publicação desta Lei Complementar correrão pelas despesas próprias do orçamento, suplementadas se necessário.
+
+Art. 5® - Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+/ V <;V \ A? \ : { 8 K A D •\*'1 ?•/
+
+Município da Estância Balneária de Praia Grande ESTADO DE SÃO PAULO N
+
+Palácio São Francisco de Assis, Município da Estância Balneária de Praia Grande, aos 10 de outubro de 2019. ano quinquagésimo terceiro da emancipação.
+
+O PEREIRA <>URÃO PREFEIT
+
+Maura Ligia Secretária Muni o\emo
+
+Registrado e publicado na Secretaria de Administração, aos 10 de outubro de 2019.
+
+Marcelo Yoshinori Kameiya Secretário Municipal de Administração
+
+Reclstrc-.co ern L, ivro C o afixado no Ouurtrc Gerai '.:o Avitcu- .^ü Fíiço Municipal
+
+conforme Ariigo 'OG cft l ei n o 661/G1O ('■ ai Orgâiuca, Cii Isi. Ba II. oô Praia Grande) ooí-anto 03 dies.
+
+W Afixado em 20 A0
+
+Lúize C £. Magathãis Chefe Olv, Ejp. Aàmitthtraftvo
+
+Processo Administrativo tf 17739/2018
+
+ANA PAUI A GONÇALVES 327353318-81 açaí 04 AVIACAO
+
+JACSON MACEDO DOS SANTOS 050850925-46 açaí 03 GUILHERMINA
+
+JOSE ERAI DO DA SILVA 888569177-34 açaí 04 AVIACAO
+
+MARIIENE DOS SANTOS 653834005-91 açaí 04 AVIACAO
+
+MARIA HELENA JORGE 080629408-61 ARTESANATO 30 FEIRA
+
+ANTONIO ALVES DA SILVA 206460738-26 ARTIGOS DE PRAIA SEM PONTO FIXO
+
+2 JULIANA FACUNDO DA SILVA 399703188-61 ARTIGOS DE PRAIA SEM PONTO FIXO
+
+3 NEUSA SEVERINASILVA 324839548-63 i ARTIGOS DE PRAIA SEM PONTO FIXO
+
+JOSE LUIZ GOMES DE AGUIAR JÚNIOR 259150078-99 BANCA DE FLORES E VELAS 07 MIRIM
+
+CARLINDO FERREIRA DOS SANTOS 158932018-25 BEBIDAS SALGADOS LANCHES EM GERAL 03 GUILHERMINA LUIZ GONZAGA BARBOSA 441468253-34 BEBIDAS SALGADOS LANCHES EM GERAL 06 OCIAN EUJACIO RICARDO MACEDO 070275998-80 BEBIDAS SALGADOS LANCHES EM GERAL 06 OCIAN WANE5SA RODRIGUES HONDA 302975618-12 BEBIDAS SALGADOS LANCHES EM GERAL 04 AVIACAO
+
+5 llNARIA GOMES MORAES PESSOA 025436908-16 BEBIDAS SALGADOS LANCHES EM GERAL 05 TUPI 6 blEGO PEREIRA CARNEIRO DA CUNHA 352.343.588-95 BEBIDAS SALGADOS LANCHES EM GERAL 03 GUILHERMINA FABiANO EDUARDO DA SILVA CAMPOS 111212308-30 BEBIDAS SALGADOS LANCHES EM GERAL 10 REAL 8 ImARIANE DE SOUZA BARBOSA 319282528-69 BEBIDAS SALGADOS LANCHES EM GERAL SEM PONTO FIXO 9 MARIA INES SILVA DOS SANTOS 080618758-10 BEBIDAS SALGADOS LANCHES EM GERAL 10 REAL 10 MAURÍCIO CASTELLO 260677678-05 BEBIDAS SALGADOS LANCHES EM GERAL 03 GUILHERMINA
+
+11 NILZA ROCHA PHILIPPI 552648169-72 BEBIDAS SALGADOS LANCHES EM GERAL 06 OCIAN 12 ROBERTO SALUSl IANO DE FARIAS 036746934-02 BEBIDAS SALGADOS U^NCHES EM GERAL 03 GUILHERMINA
+
+13 ROBERTO DIAS ROCHA 510538969-72 BEBIDAS SALGADOS LANCHES EM GERAL 06 OCIAN
+
+14 JOSE CAJUEIRO DA SILVA 184653968-41 BEBIDAS SALGADOS LANCHES EM GERAL 06 OCIAN
+
+CLARICE APARECIDA MADURO DA SILVA 247303418-48 BOX-Av Sindicatos-Beb.Salg;. e Lanches-SorvetdlS.l BOX SINDICATO
+
+GILBERTO ANTUNES DE MORAES 237.668.068-90 BRINQUEDOS 09 CAIÇARA
+
+IVANILTON MENDES XAVIER 076247408-42 COCO VERDE 07 MIRIM
+
+JOÃO EXPEDITO SOARES QUEIROZ 714697536-34 COCO VERDE 01 CANTO DO FORTE
+
+IMARIA CRISTINA ARAÚJO 290721168-44 COCO VERDE 04 AVIACAO
+
+RONALDO DA SILVA LIMA 400066308-98 j COCO VERDE 01 CANTO DO FORTE
+
+MARIA DE LO JRE ES PASSOS DA SILVA 381126278-51 01 CANTO DO FORTE
+
+ADAILTON JOSE NUNES BARRETO 666037495-72 MILHO E DER VADOS SEM PONTO FIXO
+
+ADEMILTON JOSÉ ALVES DA GAMA 216524408-01 MILHO E DER VADOS 04 AVIACAO
+
+ADRIANO SEMEAD DA SILVA 256636688-88 MILHO E DER VADOS SEM PONTO FIXO
+
+CLAUDIA CRISTIANEJORIS 162460608-38 MILHO E DER VADOS SEM PONTO FIXO
+
+EDENIZO DA SILVA 052059968-38 MILHO E DER VADOS SEM PONTO FIXO
+
+ELIENE DIAS 027409515-74 MILHO E DER VADOS SEM PONTO FIXO
+
+ESTEVÃO JOSE DA SILVA 562021996-87 MILHO E DER VADOS SEM PONTO FIXO
+
+GILBERTO ALMEIDA PEDROZA 053106688-61 MILHO E DER VADOS SEM PONTO FIXO
+
+IVANILDO PAZ DE MATOS 121304408-19 MILHO E DER VADOS 07 MIRIM
+
+JOÃO PEREIRA DA SILVA 562276635-49 MILHO E DER VADOS SEM PONTO FIXO
+
+LUCILEIDE SALÜS'"IANO DA SILVA 405262318-58 MILHO E DER VADOS 07 MIRIM
+
+LUCILENE DE OLIVEIRA SAPUCARIA 376211188-06 MILHO E DER VADOS SEM PONTO FIXO
+
+MÁRCIO DA SILVA 159094758-43 MILHO E DER VADOS 04 AVIACAO
+
+MARIA JOELMA SILVA NASCIMENTO 333241608-12 MILHO E DER VADOS SEM PONTO FIXO
+
+MARIA TEREZADEJESUS 134021978-63 MILHO E DER VADOS SEM PONTO FIXO
+
+MARIA ZELIA GOMES FILHA 280038428-08 MILHO E DER VADOS SEM PONTO FIXO
+
+17 MARINETE FERNANDEZ 248930108-08 MILHO E DER VADOS SEM PONTO FIXO
+
+IH NELZITO PEREIRA DA SILVA 195295328-65 MILHO E DER VADOS SEM PONTO FIXO
+
+19 PATRÍCIA CORRAOINI DE LORENA 212493158-08 MILHO E DER VADOS SEM PONTO FIXO
+
+20 SEVERINA DA SILVA 685015874-00 MILHO E DER VADOS SEM PONTO FIXO
+
+21 SEVERINO JOSÉ DA SILVA 236332628-81 MILHO E DER VADOS SEM PONTO FIXO
+
+22 SEVERINO TEODORO DA SILVA 498174344-00 MILHO E DER VADOS 09 CAIÇARA KATIA PRISCILA DJ FREITAS 295783038-82 MILHO E DER VADOS ARACANA
+
+LUIZ CARLOS A MORIM 433142718-83 MILHO E DER VADOS C9 cai;ara maiara tobías [)0 nascimento 441537258-97 MILHO E DER VADOS 10 real
+
+2(- ImaRCOS EMÍLIO :)A SILVA 239278938-03 MILHO E DER VADOS 05 T JPI
+
+ARILDE FERREIRA ALVES 005050978-00 MIUDEZAS EM GERAL 03GUILHERMINA MARCIA AVERSA 625806558-91 MIUDEZAS EM GERAL 03GUILHERMINA
+
+FRANCISCO ROGÉRIO OUVE RA MAIA ME 102219490001-75 NESTLÉ MARILZA MONTEIRO DOS SANTOS SORVETÉRIA 060177580001-19 NESTLE
+
+ANT0NI0LUI2 REGONATO 637159298-04 PASTEL, LANCHE, SALGADO E REFRIGERA^JTE 05 TUPI CLAYTON LUIZ SANTOS 265790428-93 PASTEL, LANCHE, SALGADO E REFRIGERA^JTE 27 VILA SÔNIA
+
+CLEONICE CASTILHO DE CARVALHO 296974868-16 PASTEL, LANCHE, SALGADO E REFRIGERAI 02 BOQUEIRÃO ODAIR ALVES ARANHA 247946068-18 PASTEL, UNCHE,SALGADO E REFRIGERANTE 26 ANTARTICA
+
+CAROLINA FERNANDES FONSECA 474731718-01 PASTEL, LANCHE, SALGADO E REFRIGERANTE 02 BOQUEIRÃO 6 IaNTONIA 50LANGE CAMPOS BORGES 199376738-01 PASTEL, LANCHE.'.AlGADO E REFRIGERANTE 25 rjPIRY
+
+1 CAMILA MARIA DOS SANTOS 431716348-99 PASTEL, LANCHE, SAI GADO E REFRIGERANTE 27 VILA SÔNIA
+
+EVANDRO DO PRADO MARINHO 265808058-11 PASTEL, LANCHE, SAIGADO E REFRIGERANTE 24 ESMERALDA
+
+9 lOÃO MARCOS DOS SAN!OS 284914488-61 PASTEL, LANCHE, SAIGADC E REFRIGERINTE 15 ir/lPERADOR
+
+10 lUARES RAIM JN[)ODA SílVA 007076068-37 PASTEL. LANCHE, SALGADO E REFRIGERANTE 14 PRINCESA
+
+KARINA BiÜNSKI ISCARlÀO 341589028-78 PASTEL, LANCHE, SALGADO E REFRIGERANTE 10 REA...
+
+];• KARLAALEXAMDFACAROliNE DA SILVA 301024858-01 PASTEL, LANCHE, SALGADO E REFRIGERANTE 10 real
+
+KELLY ARAÚJO D[ SOUZA 405756508-95 PASTEL, LANCHE, SAIGADC E REFRIGERANTE 23 ANHANGUERA
+
+M MAURÍCIO DE 50JZA BALSEIRO 307651198-03 PASTEL, LANCHE, SAIGADC E REFRIGERANTE 10 real
+
+IVl AYA R A G A R RID D A[ V f.S 397716858-48 PASTEI, LANCHE, SALGADO E REFRIGERANTE 27 VILA SONIA
+
+1!. MICHELE MAMOFIA CARMO DE SOUZA 427109908-22 PASTEL, LANCHE, SALGADO E REFRIGERA.NTE 26ANTAR-ICA
+
+PAMELA GISE.LE LIMA 230509588-04 PASTEL, LANCHE, SALGADO E REFRIGERANTE 17 SAMAMBAIA
+
+18 IrOSALINA DUARTE BARROS 291193348-90 PASTEL, LANCHE, SAIGADO E REFRIGERANTE 27 VILA SONIA
+
+19 ROSANiA RODRIGUES RIBEIRO 007039938-79 PASTEL, LANCHE, SAIGADO E REFRIGERANTE 17 SAMAMBAIA
+
+20 SUELY FERREI-A 665102528-72 PASTEL, LANCHE. SALGADDE REFRIGERANTE 23 ANHANGUERA
+
+GABRIELA APARE IIDA FERNANDES PEREIRA 474560128-06 16 MELVI
+
+IGOR HENRIQUE PRESTES JAVARES 492046978-06 PIPOCA E CHURRCS 25 rjPIRY
+
+MARIA LUCIA RAMOS DE BRITO 105126258-85 2 7 VILA SONIA
+
+DILSON ALVES DA GAMA 384097985-49 SUCO DE FRUTAS 01 CANTO DO FORTE
+
+OUELI CRISTiTiA FODRIÜUf S DE LIMA 181005968-24 SUCO DE FRUTAS 06 CCIAN
+
+SAMANTHA APAF ECIDA SAMPAIO CUSTODIO 445651248-50 SUCO DE FRUTAS 07 MIRIM
+
+DILSON DOS SANTOS | 1147507298-84 ItAPIOCAE COCADA | ISEM PONTO FIXO
+
+OS NOMES EM VERMELHO REFEREM-SE A CONTEMPLADOS NO SORTEIO QUE NÃO VIERAM SOLICITAR A AUTORIZAÇÃO DE AMBUUNTE
+
+## ANEXO II
+
+Nome CPF Bairro Atividade
+
+Sandra Dias dos Santos 121.246.398-62 Sítio do Campo Açai
+
+2 Gabriela Silva Florencio de Jesus 469.875.328-77 Sítio do Campo Açai
+
+Geziane Leite Moreira 471.000.328-90 Vila Sônia Açai
+
+Mario Fábio dos Santos Gomes 541.453.948-01 Vila Sônia Açai
+
+Antonio da Silva Gonçalves 910.095.455-15 Vila Sônia Açai
+
+Maria do Carmo Vieira dos Anjos 992.898.905-25 Sítio do Campo Açai
+
+Maria Lima Macena 053.057.948-03 Sítio do Campo Açai
+
+Simone das Dores Gonçalves Manoel 308.427.418-52 Vila Sônia Açai
+
+Josefa dos Anjos 300.423.278-22 Boqueirão Açai
+
+Tais Rodrigues de Lima Campos 442.562.788-18 Boqueirão Açai
+
+Jeferson Celestino Santos de Jesus 021.028.685-75 Boqueirão Açai
+
+Ana Valéria Cardoso 271.101.208-56 Forte Açai
+
+Cecilic Aparecida Maximino dos Anjos 292.136.318-63 Ocian Açai
+
+Geovane Ribeiro de Andrade de Jesus 006.626.655-62 Nova Mirim Açai
+
+Ana Maria Vitor Moura dos Santos 196.034.875-20 Mirim Açai
+
+Andreia Maria Tavares 324.056.888-83 Melvi Açai
+
+Irma Mathias 322.101.288-89 Ocian Açai
+
+José Ney Lima Mendes 258. 288.088-42 Ribeiropolis Açai
+
+Fernanda Bueno 036.810.456-74 Forte Açai
+
+Rose Iris Alves Ferreira 049.220.658-90 Forte Açai
+
+Guilhermina Açai 21 Beatriz Souza Silva 533.327.148-80
+
+Guilhermina Açai 22 Benedito da Luz Santos 730.406.738-15
+
+Mirim Açai 23 Damaris Vieira Barros Gomes 162.569.958-13
+
+Real Açai 24 Patricia Dias de Jesus 293.726.448-46
+
+Mirim Açai 25 Maiara Mulier Ângelo 491.876.078-32
+
+Glória Açai 26 Rosemeire Santos Silva de Jesus 303.302.178-60
+
+914.076.055-34 Mirim Açai 27 Joseane Santana Mendes
+
+Maracanã Açai 28 Leticiê de Melo Sábio 362.184.968-80
+
+Maracanã Açai 29 Leonidas aprecida Ferreira 311.523.328-05
+
+30 Carlito Albino de Souza 919.901.578-15 Aviação Açai
+
+31 Luiz Gabriel Ferreira 062.142.288-24 Anhanguera Açai
+
+32 Erica Audrei José 142.625.468-70 Antártica Açai
+
+33 Jonathan Custodio Maximino dos Santos 454.533.618-32 Ocian Açai
+
+34 Jorge Aparecido Rezende 359.951.948-22 Ocian Açai
+
+35 Nilda Aparecida Dias da Silva 275.197.058-38 Aviação Açai
+
+36 Aline de Jesus dos Santos 358.390.228-96 Tupiry Açai
+
+37 Davi Firmino da Silva 272.165..068-80 Ocian Açai
+
+38 Maria Isabel Rodrigues 062.071.008-08 Ocian Açai
+
+39 Tiago de Oliveira Silva 059.528.704-22 Anhanguera Açai
+
+40 Ivanildo Barbosa de Lima 024.590.214-70 Anhanguera Açai
+
+41 Stefani Silvestre da Silva 453.748.668-69 Tupiry Açai
+
+42 Erika Cristina da Silva 376.029.118-06 Esmeralda Açai
+
+43 Guilherme Machado de Lima 412.893.208-61 Antártica Açai
+
+44 Glaucinei Ribeiro de França 362.183.448-60 Mirim Açai
+

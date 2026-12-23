@@ -1,0 +1,41 @@
+---
+titulo: "Lei Ordinária nº 5.593, de 06 de fevereiro de 2006"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "5593"
+data: "2006-02-06"
+municipio: "Teófilo Otoni"
+uf: "MG"
+codigo_ibge: "3168606"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.teofilootoni.mg.leg.br/norma/2626"
+fonte_texto: "https://sapl.teofilootoni.mg.leg.br/media/sapl/public/normajuridica/2006/2626/2626_texto_integral.html"
+sha256_fonte: "91b619b0a8e22d670fd27ea3e8c57f43413de624ec24188fcf9c418bc63ff605"
+sha256_texto: "9d605df154997404cc6fd28e5a0d1ae361b285be93fb3e070a5afd939f349534"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 5.593, de 06 de fevereiro de 2006
+
+Lei nº 5.593
+
+Dispõe sobre denominação de logradouro público e dá outras providências.
+
+A Câmara Municipal de Teófilo Otoni aprova:
+
+Art. 1º- Fica denominada Trav. João Burmann, a travessa sem nome ( Rua João Burmann) no bairro Matinha.
+
+Art. 2º- O Executivo Municipal providenciará a colocação de placas denominativas, bem como as comunicações afins.
+
+Art. 3º- Esta lei entrará em vigor na data de sua publicação.
+
+Art. 4º- Revogam-se as disposições em contrário.
+
+Câmara Municipal de Teófilo Otoni, 06 de fevereiro de 2006.
+
+Northon Neiva Diamantino
+
+Presidente da Câmara Municipal
+
+Autoria: Wanne Vieira do Amaral
+

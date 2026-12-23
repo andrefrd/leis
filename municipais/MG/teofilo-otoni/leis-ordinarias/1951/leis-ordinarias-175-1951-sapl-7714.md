@@ -1,0 +1,37 @@
+---
+titulo: "Lei Ordinária nº 175, de 23 de abril de 1951"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "175"
+data: "1951-04-23"
+municipio: "Teófilo Otoni"
+uf: "MG"
+codigo_ibge: "3168606"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.teofilootoni.mg.leg.br/norma/7714"
+fonte_texto: "https://sapl.teofilootoni.mg.leg.br/media/sapl/public/normajuridica/1951/7714/7714_texto_integral.html"
+sha256_fonte: "ab9c85d3ee54eee1c23d13f0f94e9ae2202517b9c57620963be3e75ee9a3aa0d"
+sha256_texto: "f2fde9258db3e4aa15b088fcf58086a90ff9f9ce070618b82d49653875bc77ec"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 175, de 23 de abril de 1951
+
+LEI N° 174
+
+ABRE CREDITO ESPECIAL
+
+Art. 1°- Fica o Sr. Prefeito do Município autorizado a dispender até a importância de CR$ 40.000,00 (quarenta mil cruzeiros) para a construção dos aterros nas cabeceiras da ponte sobre o Rio Mucuri, na fazenda do Sr. Pedro Alves Pereira, que liga este município ao de Caraí.
+
+Art. 2°- Para atender ao disposto do art. 1°, fica aberto para crédito especial de CR$ 40.000,00 (quarenta mil cruzeiros).
+
+**Art. 3°** - Para atender as disposições em contrário, entrará esta lei e vigor na data de sua publicação.
+
+Sala das Sessões da Câmara Municipal, 23 de de abril de 1.951.
+
+ADERBAL DE OLIVEIRA BARACH
+
+PRESIDENTE
+
+Autoria Executivo Municipal
+

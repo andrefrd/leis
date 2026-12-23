@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.541, de 04 de fevereiro de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1541"
+data: "1980-02-04"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI Nº CM-031/79 - REVOGADA PELA LEI Nº 1575/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/6975"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/6975/6975_texto_integral.pdf"
+sha256_fonte: "8dfc6bef06cb87008218bdaaf8d02cf137aa7048afb9c4a29d76f9c873048191"
+sha256_texto: "21d1c3e5060d01bfaa377ded69505edbbc013ef030493577633780eb2442d9c9"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.541, de 04 de fevereiro de 1980
+
+LEI N.: 01541
+
+DENOMINA-SE R.OLIMPIO MEIRELES A ATUAL R. EUCLIDES DA CUNHA, NO BAIRRO PORTO VELHO, NESTA CIDADE.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DENOMINADO R.OLIMPIO MEIRELES ATUAL R.EUCLIDES DA CUNHA, NO BAIRRO PORTO VELHO, NESTA CIDADE DE DIVINOPOLIS - MG.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO ESTA LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, EM 07 DE FEVEREIRO DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.49 DE 29/02/1980
+

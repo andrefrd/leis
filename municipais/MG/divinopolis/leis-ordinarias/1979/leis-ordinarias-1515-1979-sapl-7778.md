@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.515, de 27 de agosto de 1979"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1515"
+data: "1979-08-27"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL Nº CM-019/79."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/7778"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1979/7778/7778_texto_integral.pdf"
+sha256_fonte: "71a978d501a362ec5a7fd5d555c23ebc8c9f68912c692974277da7da828b76d9"
+sha256_texto: "5bbf3e473eb99f0446868c76e95ac55d7914c76aa8b0467cc59b3bb81011073a"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.515, de 27 de agosto de 1979
+
+LEI N.: 01515
+
+DENOMINA-SE RUA JOSE AFONSO MICHELINI A ATUAL RUA "13" DO BAIRRO NOSSA SENHORA DAS GRACAS.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - PASSA A DENOMINAR-SE RUA JOSE AFONSO MICHELINI A ATUAL RUA "13" DO BAIRRO NOSSA SENHORA DAS GRACAS, NESTA CIDADE.
+
+ART.2 - REVOGADAS AS DISPOSICOES EM CONTRARIO, ESTA LEI ENTRARA EM VI- GOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 30 DE AGOSTO DE 1979.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.42 DE 13/09/1979
+

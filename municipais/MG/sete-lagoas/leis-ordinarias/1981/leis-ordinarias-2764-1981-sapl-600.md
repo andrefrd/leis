@@ -1,0 +1,35 @@
+---
+titulo: "Lei  nº 2.764, de 09 de julho de 1981"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei "
+numero: "2764"
+data: "1981-07-09"
+municipio: "Sete Lagoas"
+uf: "MG"
+codigo_ibge: "3167202"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.setelagoas.mg.leg.br/norma/600"
+fonte_texto: "https://sapl.setelagoas.mg.leg.br/media/sapl/public/normajuridica/1981/600/600_texto_integral.pdf"
+sha256_fonte: "90a43dbe807836cb12809c155cc3403243e23c652b82fc9649cafedc31358897"
+sha256_texto: "555548ef117352ca46566a614aff63ed5c987c0b39586cfeb67f05928cac3479"
+baixado_em: "2026-10-22"
+---
+
+# Lei  nº 2.764, de 09 de julho de 1981
+
+LEI Nº 2764, DE 9 DE JULHO DE 1981.
+
+DÁ DENOMINAÇÃO A VIA PÚBLICA.
+
+A Câmara de Vereadores de Sete Lagoas votou e eu sanciono a seguinte lei:
+
+**Art. 1º** Passa a denominar-se Rua Itamarandiba, a atual Rua 42 do segundo loteamento Interlagos, que se inicia na Av. Perimetral entre as quadras 46 e 47, e termina na Rua 38 entre a quadra 44 do mesmo loteamento.
+
+**Art. 2º** Revogam-se as disposições em contrário, entrando esta lei em vigor na data de sua publicação.
+
+Prefeitura Municipal de Sete Lagoas, 9 de julho de 1981.
+
+Prefeito Municipal
+
+Secretário Municipal de Administração
+

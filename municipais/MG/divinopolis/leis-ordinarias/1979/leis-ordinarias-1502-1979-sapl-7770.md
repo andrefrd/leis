@@ -1,0 +1,35 @@
+---
+titulo: "Lei Ordinária nº 1.502, de 25 de junho de 1979"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1502"
+data: "1979-06-25"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL N° CM-010/79."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/7770"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1979/7770/7770_texto_integral.pdf"
+sha256_fonte: "14826e4d54d7759b966ebdec590d115243b5e059d38379da5cd83e1d9c43e101"
+sha256_texto: "0c9cc5b0698a9c2c3c87b2a7539518f69ffe1242c55fe44aa7006fc8694d2a91"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.502, de 25 de junho de 1979
+
+LEI N.: 01502
+
+DECLARA DE UTILIDADE PUBLICA O CENTRO DE UMBANDA TENDA DA VO RITA.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DECLARADO DE UTILIDADE PUBLICA O CENTRO DE UMBANDA TENDA DA VO RITA, FUNDADO AOS 30/01/1978, COM SEDE A RUA ALAGOAS, 225 NESTA CIDADE DE DIVINOPOLIS - MG.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO A PRESENTE
+
+LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, EM 03 DE JULHO DE 1979.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.40 DE 16/07/1979
+

@@ -1,0 +1,41 @@
+---
+titulo: "Lei nº 2.540, de 08 de julho de 1992"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "2540"
+data: "1992-07-08"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Projeto de lei 53/92"
+fonte: "https://sapl.araxa.mg.leg.br/norma/1106"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/1992/1106/1106_texto_integral.pdf"
+sha256_fonte: "4c468551e43d92372a4cefc6d68e005cbb234d87e614b80654155aa5c5e541f6"
+sha256_texto: "d25a63df1de1d667be165f5bb68cd3508ebb1c42cb49bfb2a2d2928da3d81381"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 2.540, de 08 de julho de 1992
+
+CÂMARA MUNICIPAL DE ARAXÁ ­ESTADO DE MINAS GERAIS
+
+LEI Nº 2.540/1992
+
+Dispõe sobre denominação de Via Pública.
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus decreta e eu, Prefeito, sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** - Passa a denominar rua José Raimundo Roque, a Rua A no Bairro Francisco Duarte.
+
+**Art. 2º** - O Sr. Prefeito mandará afixar placas denominativas em locais próprios.
+
+**Art. 3º** - Revogam-se as disposições em contrário, entrando esta Lei em vigor na data de sua publicação.
+
+Prefeitura Municipal de Araxá, em 08 de julho de 1992.
+
+DR. WALDIR BENEVIDES DE ÁVILA Prefeito Municipal
+
+LUIZ GONZAGA DI MAMBRO Chefe de Gabinete
+
+Pça.: Coronel Adolfo, n° 09 Centro, Cep 38183­085 Fone/Fax: (34)3662­3040 .
+

@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.579, de 09 de junho de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1579"
+data: "1980-06-09"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL N° CM- 025/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/6780"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/6780/6780_texto_integral.pdf"
+sha256_fonte: "893e9d23cff7e36ba9db13254bfe1931024982d18215542f331585b86382cd44"
+sha256_texto: "a3d35f08cd7e3314147f9c2cfe27c8e5951fcd26e0d4ccb3c640600a515e0014"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.579, de 09 de junho de 1980
+
+LEI N.: 01579
+
+DENOMINA-SE RUA SEVERO ANTONIO ALMADA A ATUAL RUA "2" DO BAIRRO SANTA TEREZA, NESTA CIDADE.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DENOMINADA RUA SEVERO ANTONIO ALMADA A ATUAL RUA "2" DO BAIRRO SANTA TEREZA, NESTA CIDADE DE DIVINOPOLIS.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO A PRESENTE LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 10 DE JUNHO DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.56 DE 12/07/1980
+

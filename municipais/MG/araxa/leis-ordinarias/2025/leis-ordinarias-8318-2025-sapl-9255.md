@@ -1,0 +1,43 @@
+---
+titulo: "Lei nº 8.318, de 14 de fevereiro de 2025"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "8318"
+data: "2025-02-14"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.araxa.mg.leg.br/norma/9255"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/2025/9255/lei_no_8.318.doc"
+sha256_fonte: "cc8cb2b644ea8a98e465be4feb187bf03077cf788478e2fe4f753eb0d59a761f"
+sha256_texto: "4c14b79f3413da42f3bbc01ee854f12d724458429e50f73b738982768a97e84b"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 8.318, de 14 de fevereiro de 2025
+
+CÂMARA MUNICIPAL DE ARAXÁ - ESTADO DE MINAS GERAIS
+
+**LEI Nº 8.318 DE 14 DE FEVEREIRO DE 2025**
+
+**Autoriza o Poder Executivo a celebrar Termo de Fomento com a Associação dos Moradores e Amigos dos Bairros Adhemar Rodrigues Vale, Andreia, Área III e Estância-AMVEA.**
+
+**A CÂMARA MUNICIPAL DE ARAXÁ**, com a Graça de Deus aprova e eu, Prefeito, sanciono e promulgo a seguinte Lei:
+
+**Art. 1º.** Fica o **Município de Araxá** autorizado a firmar Termo de Fomento com a **Associação dos Moradores e Amigos dos Bairros Adhemar Rodrigues Vale, Andreia, Área III e Estância-AMVEA,** inscrita no CNPJ sob o nº 20.060.430/0001-06, no sentido de conceder-lhe contribuição no valor de **R$ 89.640,00** (oitenta e nove mil seiscentos e quarenta reais), para fins de apoiar a realização do **“Araxá na Folia 2025”,** em conformidade com o Plano de Trabalho apresentado.
+
+**Art. 2º.** Para fazer face às despesas decorrentes da presente Lei serão utilizados recursos consignados no orçamento vigente sob a ficha número 951.
+
+**Art. 3º.** Esta Lei entra em vigor na data de sua publicação.
+
+**RUBENS MAGELA DA SILVA**
+
+**Prefeito Municipal de Araxá**
+
+**Av. João Paulo II – nº 1200 – Guilhermina Vieira Chaer – Araxá-MG, CEP: 38184-122**
+
+**Fone/Fax: (34)3662-3040**
+
+**www.araxa.mg.leg.br**
+

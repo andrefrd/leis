@@ -1,0 +1,35 @@
+---
+titulo: "Lei Ordinária nº 1.553, de 24 de março de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1553"
+data: "1980-03-24"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL Nº CM-007/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/6763"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/6763/6763_texto_integral.pdf"
+sha256_fonte: "962ba785c625eb0870c8a916e4a377bf4236687c37305a5d971fd16da29fbfad"
+sha256_texto: "7100b082cc8259e15c5ed157717efbe5087491acd897c75a9c42c76228987c1d"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.553, de 24 de março de 1980
+
+LEI N.: 01553
+
+DENOMINA R.JOAQUIM TEIXEIRA DO NASCIMENTO A ATUAL R.DOIS DO BAIR- RO INTERLAGOS.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DENOMINADA R.JOAQUIM TEIXEIRA DO NASCIMENTO A ATUAL R.DO- IS NO BAIRRO INTERLAGOS, NESTA CIDADE.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO A PRESENTE
+
+LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, EM 01 DE ABRIL DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.52 DE 30/04/1980
+

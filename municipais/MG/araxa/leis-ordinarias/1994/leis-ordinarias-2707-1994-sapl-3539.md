@@ -1,0 +1,51 @@
+---
+titulo: "Lei nº 2.707, de 25 de março de 1994"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "2707"
+data: "1994-03-25"
+municipio: "Araxá"
+uf: "MG"
+codigo_ibge: "3104007"
+versao_texto: "texto integral anexado no SAPL municipal; Projeto de Lei 40/94"
+fonte: "https://sapl.araxa.mg.leg.br/norma/3539"
+fonte_texto: "https://sapl.araxa.mg.leg.br/media/sapl/public/normajuridica/1994/3539/3539_texto_integral.pdf"
+sha256_fonte: "4883c885d6d0493e108e93519f466e092015ac1b06f7264879cf19b10de36fe2"
+sha256_texto: "a2ff0f7483a972f646bd396a160df445279a79e487015b36939e25779969bdd6"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 2.707, de 25 de março de 1994
+
+CÂMARA MUNICIPAL DE ARAXÁ -ESTADO DE MINAS GERAIS
+
+LEI Nº 2.707
+
+Autoriza a abertura de Crédito Suplementar.
+
+A CÂMARA MUNICIPAL DE ARAXÁ, com a Graça de Deus decreta e eu, Prefeito sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** - Fica aberto o Crédito Suplementar no valor de CR$15.000.000,00 (quinze milhões de cruzeiros reais) à dotação orçamentária abaixo discriminada:
+
+1350 – SECRETARIA MUNICIPAL DE SAÚDE
+
+1350.13754282.065 – Administração, Operacionalização dos Serviços de Saúde – CR$15.000.000,00 4120.10 – Equipamentos e Material Permanente – CR$15.000.000,00
+
+**Art. 2º** - Para ocorrer ao disposto no artigo anterior será utilizado até o valor do crédito cogitado, a dotação orçamentária abaixo discriminada:
+
+9999 – RESERVA DE CONTINGÊNCIA
+
+99999999.999 – Reserva de Contingência – CR$15.000.000,00 9999.10 – Reserva de Contingência – CR$15.000.000,00
+
+**Art. 3º** - Revogadas as disposições em contrário, entra esta Lei em vigor na data de sua publicação.
+
+Prefeitura Municipal de Araxá, em 25 de março de 1994.
+
+DR. JEOVÁ MOREIRA DA COSTA Prefeito Municipal
+
+DR. JOSÉ SEBASTIÃO CHEIR DIB Procurador Geral do Município
+
+JOSÉ CLEMENTINO DOS SANTOS Secretário Municipal de Fazenda
+
+Pça.: Coronel Adolfo, n° 09 Centro, Cep 38183-085 Fone/Fax: (34)3662-3040 .
+

@@ -1,0 +1,43 @@
+---
+titulo: "Resolução nº 852, de 07 de agosto de 2003"
+tipo: "Resolução"
+tipo_na_fonte: "Resolução"
+numero: "852"
+data: "2003-08-07"
+municipio: "Teófilo Otoni"
+uf: "MG"
+codigo_ibge: "3168606"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.teofilootoni.mg.leg.br/norma/6974"
+fonte_texto: "https://sapl.teofilootoni.mg.leg.br/media/sapl/public/normajuridica/2003/6974/6974_texto_integral.html"
+sha256_fonte: "be82e8c54445b892482f239eef9816785afb7456e9e3c79eace495a7c1a7f855"
+sha256_texto: "1f811ff05e9e0dfd7ee11839bb3550866dcd3a199a7069fa63f08d25c65b2925"
+baixado_em: "2026-10-22"
+---
+
+# Resolução nº 852, de 07 de agosto de 2003
+
+Resolução nº 852
+
+Concede Medalha Comemorativa do Sesquicentenário de Teófilo Otoni.
+
+A Câmara Municipal de Teófilo Otoni aprova e sua Mesa Diretora promulga a seguinte Resolução:
+
+Art. 1º- Fica Concedida ao Sr. Altamiro de Souza Silva, a Medalha Comemorativa do Sesquicentenário de Teófilo Otoni- Minas Gerais.
+
+Parágrafo único- A comenda de que trata o “caput” deste artigo, será entregue em solenidade a realizar-se no dia 07 de setembro do corrente ano, data de aniversário da Fundação do Município Teófilo Otoni.
+
+Art. 2º- Revogam-se as disposições em contrário, entrando esta resolução em vigor na data de sua publicação.
+
+Câmara Municipal de Teófilo Otoni, 07 de agosto de 2003.
+
+Nelson Eustáquio Veiga Silva
+
+Presidente da Câmara Municipal
+
+Regina Celi Siqueira
+
+1ª Secretária
+
+Autoria: Nelson Eustáquio Veiga Silva
+
