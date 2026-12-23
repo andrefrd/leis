@@ -1,0 +1,45 @@
+---
+titulo: "Lei nº 6.226, de 21 de novembro de 2016"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "6226"
+data: "2016-11-21"
+municipio: "Varginha"
+uf: "MG"
+codigo_ibge: "3170701"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.varginha.mg.leg.br/norma/2121"
+fonte_texto: "https://sapl.varginha.mg.leg.br/media/sapl/public/normajuridica/2016/2121/lei6226-2016.pdf"
+sha256_fonte: "0bb0585e4d8cc6fd074b7a630ab85b2dd6cba59c57ec8b5abef287acc18f384f"
+sha256_texto: "ac1e80b32ad6c557808bdef95647aed28467c7bd333579e71581990ad1e701a7"
+baixado_em: "2026-10-22"
+---
+
+# Lei nº 6.226, de 21 de novembro de 2016
+
+r
+
+PREFEITURA DO MUNICÍPIO DE VARGINHA
+
+LEI N-9 6.226
+
+DISPÕE SOBRE DENOMINAÇÃO DE LOGRADOURO PÚBLICO.
+
+O Povo do Município de Varginha, Estado de Minas Gerais, por seus representantes na Câmara Municipal, aprovou e eu, em seu nome, sanciono a seguinte Lei,
+
+**Art. 1°** A atual Avenida 1, localizada no bairro Belo Horizonte II, passará a denominar-se:
+
+AVENIDA SEBASTIANA JACOB DOS SANTOS
+
+**Art. 29** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Mando, portanto, a todas as autoridades a quem o conhecimento e execução desta Lei pertencer, que a cumpram e a façam cumprir, tão inteiramente como nela se contém.
+
+Prefeituras do Município de Varginha, 21 de novembro 2016; 134° da Ema ipação Político-Administrativa do Município.
+
+ANTÔNIO SILVA PREFEITO MUNICIPAL
+
+MIRIA LÊD AGU/AR OLGADO CARLOS HONÓRIO OTTONI JÚNIOR SECRETÁRIA MUNICIPAL DE SECRETÁRIO MUNICIPAL DE GOVERNO \_ADMINISTRAÇÃO
+
+PEDRO ANTÔNIO LOPES GAZZOLA SECRETÁRIO MUNICIPAL DE PLANEJAMENTO URBANO
+
