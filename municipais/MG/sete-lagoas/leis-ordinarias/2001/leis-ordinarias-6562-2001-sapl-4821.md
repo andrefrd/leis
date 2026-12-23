@@ -1,0 +1,41 @@
+---
+titulo: "Lei  nº 6.562, de 23 de novembro de 2001"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei "
+numero: "6562"
+data: "2001-11-23"
+municipio: "Sete Lagoas"
+uf: "MG"
+codigo_ibge: "3167202"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.setelagoas.mg.leg.br/norma/4821"
+fonte_texto: "https://sapl.setelagoas.mg.leg.br/media/sapl/public/normajuridica/2001/4821/4821_texto_integral.pdf"
+sha256_fonte: "237f430503543015124faa3f810b99ca333ce287f174a5abe55cfdbdcafda8ad"
+sha256_texto: "27025a66cf3597e0b9d6e58d3aae6949a6f1b3d9db643700d82da34566a50fc9"
+baixado_em: "2026-10-22"
+---
+
+# Lei  nº 6.562, de 23 de novembro de 2001
+
+www.LeisMunicipais.com.br
+
+LEI Nº 6562, de 23 de novembro de 2001
+
+DENOMINA VIA PÚBLICA - RUA JOSÉ ALVES TEIXEIRA.
+
+O Povo do Município de Sete Lagoas, por seus representantes legais, votou, e eu em seu nome sanciono a seguinte Lei:
+
+**Art. 1º** - Passa a denominar-se Rua JOSÉ ALVES TEIXEIRA, a atual Rua "B" que se inicia na Rua "L" entre as quadras 10 e 11 (dez e onze) e termina na Avenida "03" entre as quadras 02 e 03 (dois e tres), do Bairro Flórida, nesta cidade.
+
+**Art. 2º** - Fica o Poder Executivo Municipal autorizado a providenciar a colocação de placas indicativas da denominação do local e a devida comunicação à Empresa Brasileira de Correios e Telégrafos - EBCT, Companhia Energética de Minas Gerais - CEMIG, ao Serviço Autônomo de Água, Esgoto e Saneamento Urbano - SAAE, à Telecomunicações de Minas Gerais S/A - TELEMAR, aos Cartórios de Registro de Imóveis e ao Poder Judiciário.
+
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
+
+Prefeitura Municipal de Sete Lagoas, 23 de Novembro de 2001.
+
+RONALDO CANABRAVA Prefeito Municipal
+
+SEBASTIÃO NUNES LANZA Secretário Municipal de Administração
+
+ELIZABETH DAS GRAÇAS ABREU E SILVA Procuradora Geral do Município
+
