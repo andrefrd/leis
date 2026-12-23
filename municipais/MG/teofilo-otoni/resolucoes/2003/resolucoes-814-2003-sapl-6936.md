@@ -1,0 +1,43 @@
+---
+titulo: "Resolução nº 814, de 07 de agosto de 2003"
+tipo: "Resolução"
+tipo_na_fonte: "Resolução"
+numero: "814"
+data: "2003-08-07"
+municipio: "Teófilo Otoni"
+uf: "MG"
+codigo_ibge: "3168606"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.teofilootoni.mg.leg.br/norma/6936"
+fonte_texto: "https://sapl.teofilootoni.mg.leg.br/media/sapl/public/normajuridica/2003/6936/6936_texto_integral.html"
+sha256_fonte: "2d3b50692cbf0accd37733c5b2652fd47dbb6cb1121cb5fcdf5933a974682177"
+sha256_texto: "0a5b3e832c8beec679b42f9e0c3ac740d9b708f105005f17607527909a3d7a71"
+baixado_em: "2026-10-22"
+---
+
+# Resolução nº 814, de 07 de agosto de 2003
+
+Resolução nº 814
+
+Concede Ordem do Mérito Legislativo.
+
+A Câmara Municipal de Teófilo Otoni aprova e sua Mesa Diretora promulga a seguinte Resolução:
+
+**Art. 1º** - Fica concedida a Ordem do Mérito Legislativo grau “d” (insígnia Ametista) ao Cabo PM Orozimbo Almeida Costa, conforme resolução 758 de 27 de janeiro de 2003.
+
+Parágrafo Único – A entrega da Ordem do Mérito Legislativo que trata o “caput” deste artigo, será entregue em sessão solene, previamente convencionada com o homenageado e o Conselho da Ordem.
+
+**Art. 2º** - Revogam-se as disposições em contrário, entrando esta resolução em vigor na data de sua publicação.
+
+Câmara Municipal de Teófilo Otoni, 07 de agosto de 2003.
+
+Nelson Eustáquio Veiga Silva
+
+Presidente da Câmara Municipal
+
+Regina Celi Siqueira
+
+1ª Secretária
+
+Autoria: José Nilton Alves Machado
+
