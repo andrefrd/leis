@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.525, de 15 de outubro de 1979"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1525"
+data: "1979-10-15"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI Nº CM-025/79."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/7784"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1979/7784/7784_texto_integral.pdf"
+sha256_fonte: "8675fc90ef52e689e426b7b594f3b3ab9d750ac4055af7411d7aeb33cfc959f0"
+sha256_texto: "0c841007ec7cd099083093915da77ce1c3daaedc766ccb07990b694ef4ec8147"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.525, de 15 de outubro de 1979
+
+LEI N.: 01525
+
+DECLARA DE UTILIDADE PUBLICA O CLUBE DAS ACACIAS DE DIVINOPOLIS.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DECLARADO DE UTILIDADE PUBLICA, O CLUBE DAS ACACIAS DE DI- VINOPOLIS, SOCIEDADE CIVIL, SEM FINS LUCRATIVOS, COM A FINALIDADE DE PROMOVER O BEM ESTAR SOCIAL.
+
+ART.2 - ESTA LEI ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, REVOGADAS AS DISPOSICOES EM CONTRARIO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 17 DE OUTUBRO DE 1979.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.44 DE 28/10/1979
+

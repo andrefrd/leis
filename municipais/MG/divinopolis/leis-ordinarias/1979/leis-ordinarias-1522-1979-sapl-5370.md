@@ -1,0 +1,35 @@
+---
+titulo: "Lei Ordinária nº 1.522, de 24 de setembro de 1979"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1522"
+data: "1979-09-24"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; Transformado na Lei Nº1.522."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/5370"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1979/5370/5370_texto_integral.pdf"
+sha256_fonte: "265e5737870b0382742e4ae1e063503c62cabe5161e12102ca6c18ab565baeaa"
+sha256_texto: "b00ba9c7d8a9ff710a93233acdf2da591c27d42e8f09cb2e6d22aa32fe0b09ed"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.522, de 24 de setembro de 1979
+
+LEI N.: 01522
+
+ISENCAO A FAVOR DA ASSOCIACAO DOS EX-COMBATENTES.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - CONCEDE-SE ISENCAO DAS TAXAS DE ESGOTO E PAVIMENTACAO A ASSO- CIACAO DOS EX-COMBATENTES DO BRASIL, SECAO DE DIVINOPOLIS, PELO SEU IMOVEL SEDE.
+
+ART.2 - A ISENCAO REFERIDA NO ARTIGO 1 PERDURARA APENAS ENQUANTO OS SERVICOS MENCIONADOS PERTECEREM AO SISTEMA MUNICIPAL.
+
+ART.3 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO ESTA LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 27 DE SETEMBRO DE 1979.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.43 DE 10/10/1979
+

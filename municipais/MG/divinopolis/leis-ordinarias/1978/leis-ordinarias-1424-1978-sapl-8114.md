@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.424, de 13 de setembro de 1978"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1424"
+data: "1978-09-13"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI N° CM-029/78."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/8114"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1978/8114/8114_texto_integral.pdf"
+sha256_fonte: "6c0193966a90600a113c1570e4068e7f50cc0822638dfbde1d3e1b1c0797145f"
+sha256_texto: "72ac768636aaca5b4d817345fa9a07a4c499f3358238137cd78c461cb4b3a28f"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.424, de 13 de setembro de 1978
+
+LEI N.: 01424
+
+DENOMINA-SE AVENIDA MIGUEL RODRIGUES FILHO A ATUAL AVENIDA "A" DO BAIRRO PLANALTO NESTA CIDADE.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DENOMINADA AVENIDA MIGUEL RODRIGUES FILHO, A ATUAL AVENIDA "A" DO BAIRRO PLANALTO NESTA CIDADE.
+
+ART.2 - ESTA LEI ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, REVOGADAS AS DISPOSICOES EM CONTRARIO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 14 DE SETEMBRO DE 1978.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.27 DE 30/09/1978
+

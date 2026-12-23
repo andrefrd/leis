@@ -1,0 +1,35 @@
+---
+titulo: "Lei Ordinária-CM nº 9.036, de 13 de maio de 2022"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "9036"
+data: "2022-05-13"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/18609"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2022/18609/9036.pdf"
+sha256_fonte: "fd13bcda441dc7c45c096bd628b12b81303d8ca66f18408d88d6e329fe55b35e"
+sha256_texto: "094c918ee6490cf055398fe5391abab50c64b4d9882c609a44763225ecdb919a"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária-CM nº 9.036, de 13 de maio de 2022
+
+LEI N° 9.036, DE 13 DE MAIO DE 2022
+
+Dispõe sobre a descaracterização e novo zoneamento para quadra 04, zona 05, localizada na Rua Itapecerica no Bairro Parque Jardim Capitão Silva, classificados como ZR-2, passando a classificação para ZC-2.
+
+O Presidente da Câmara Municipal de Divinópolis, Vereador Eduardo Print Júnior, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:
+
+**Art. 1º** Ficam descaracterizados de sua classificação como ZR-2 (Zona Residencial dois), os imóveis situados na Rua Itapecerica entre as Ruas Mato Grosso e Maranhão no Bairro Jardim Capitão Silva, localizados na quadra nº 04 (quatro), zona nº 05 (cinco) passando à classificação de ZC-2 (Zona Comercial dois), nos termos da Lei nº 2.418, de 18 de novembro de 1988.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Divinópolis 13 de maio de 2022.
+
+Vereador Eduardo Print Jr. Presidente da Câmara
+
+Rua São Paulo, 277 – Praça Jovelino Rabelo – Centro – CEP 35.500-006 – Fone (37) 2102-8200 – Fax: 2102-8290 Portal: www.divinopolis.mg.leg.br e-mail: geral@divinopolis.mg.leg.br
+

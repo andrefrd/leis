@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.545, de 25 de fevereiro de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1545"
+data: "1980-02-25"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL Nº CM-002/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/6760"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/6760/6760_texto_integral.pdf"
+sha256_fonte: "2d68a2f827e8da93b064270922e83dd930ad34060a406a84086f1fc17e909c40"
+sha256_texto: "a68fa7e0587849231ff69a336ea8a7545cd19747fd3343c2dd946833641ad530"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.545, de 25 de fevereiro de 1980
+
+LEI N.: 01545
+
+PASSA A DENOMINAR-SE R.JOAO DE OLIVEIRA A ATUAL R.DIVINOPOLIS, NO BAIRRO ICARAI, NESTA CIDADE DE DIVINOPOLIS.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - PASSA A DENOMINAR-SE R.JOAO DE OLIVEIRA A ATUAL R.DIVINOPOLIS, NO BAIRRO ICARAI, NESTA CIDADE DE DIVINOPOLIS - MG.
+
+ART.2 - REVOGADAS AS DISPOSICOES EM CONTRARIO, ESTA LEI ENTRARA EM VI- GOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, EM 28 DE FEVEREIRO DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.50 DE 19/03/1980
+

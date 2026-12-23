@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 578, de 29 de outubro de 1963"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "578"
+data: "1963-10-29"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/8074"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1963/8074/8074_texto_integral.pdf"
+sha256_fonte: "1ade0ca944f8ebb987b25d2f2800de555ca0bf7518c950a1a94cb0a855d46bfc"
+sha256_texto: "6763f040ed093e1c703c2898641b9146f77b1d73ec5f79cee548f47ae7278da6"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 578, de 29 de outubro de 1963
+
+LEI N.: 00578
+
+DISPOE SOBRE ISENCAO TRIBUTARIA PARA O "ESTRELA DO OESTE FUTEBOL CLUBE".
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA O "ESTRELA DO OESTE FUTEBOL CLUBE", AGREMIACAO ESPORTIVA COM SEDE NESTA CIDADE, ISENTO DO IMPOSTO DE TRANSMISSAO "INTER-VIVOS", PARA RE- CEBIMENTO DE ESCRITURA DE DOACAO DE TERRENO DESTINADO A CONSTRUCAO DE PRACA DE ESPORTES.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO ESTA LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, EM 29 DE OUTUBRO DE 1963.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL DIARIO DO OESTE - N.954 DE 03/11/1963
+

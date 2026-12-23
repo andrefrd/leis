@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.573, de 02 de junho de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1573"
+data: "1980-06-02"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL Nº CM-014/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/6968"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/6968/6968_texto_integral.pdf"
+sha256_fonte: "b629b73b92abd1f436e26bc11537f0d7ac0d0a7b708b5dd06811e99cb8a84652"
+sha256_texto: "2f479864284e1244440068568ae0b88426c50b871796d0364df862f24fd39582"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.573, de 02 de junho de 1980
+
+LEI N.: 01573
+
+DENOMINA-SE RUA RAIMUNDO FERREIRA DA SILVA A ATUAL RUA "8" DO BAIRRO SANTA TERESA, NESTA CIDADE.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA DENOMINADA RUA RAIMUNDO FERREIRA DA SILVA A ATUAL RUA "8" DO BAIRRO SANTA TERESA, NESTA CIDADE DE DIVINOPOLIS - MG.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO ESTA LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 10 DE JUNHO DE 1980.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.56 DE 12/07/1980
+

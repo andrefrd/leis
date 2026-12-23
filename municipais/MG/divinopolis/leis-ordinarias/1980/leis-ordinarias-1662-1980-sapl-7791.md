@@ -1,0 +1,29 @@
+---
+titulo: "Lei Ordinária nº 1.662, de 17 de setembro de 1980"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1662"
+data: "1980-09-17"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; PROJETO DE LEI MUNICIPAL N° CM-074/80."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/7791"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1980/7791/7791_texto_integral.pdf"
+sha256_fonte: "bd24ca97fe3835f6c7f418ff758486f0a106b7c1264954e9d82f8172b608b238"
+sha256_texto: "957d36f92af01e9a9b8589eb7c20941fefe563ca0a77c12bfa3ed938aa2f44e4"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.662, de 17 de setembro de 1980
+
+/(,1   '(120,1$-26e'$6,/9$'2/,9(,5$$$78$/58$³´'2%$,552 %(/9('(5(,, 
+
+**Art. 1º** Fica denominada José da Silva de Oliveira,a atual rua “5”, do Bairro Belvedere II, nesta cidade de Divinópolis-MG.
+
+**Art. 2º** Revogam-se as disposições em contrário, entrando a presente lei em vigor na data de sua publicação.
+
+Divinópolis, 17 de novembro de 1980.
+
+$UL6RDUHVGH2OLYHLUD 3UHVLGHQWHGD&kPDUD  Projeto CM-74/80 PUBLICACAO: JORNAL PARTICIPAÇÃO - Nº 65 DE 23/01/1981
+

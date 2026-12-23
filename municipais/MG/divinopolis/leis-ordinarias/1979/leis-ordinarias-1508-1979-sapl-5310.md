@@ -1,0 +1,33 @@
+---
+titulo: "Lei Ordinária nº 1.508, de 06 de agosto de 1979"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1508"
+data: "1979-08-06"
+municipio: "Divinópolis"
+uf: "MG"
+codigo_ibge: "3122306"
+versao_texto: "texto integral anexado no SAPL municipal; Transformado na Lei Nº1.508 de 06/08/1979."
+fonte: "https://sapl.divinopolis.mg.leg.br/norma/5310"
+fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1979/5310/5310_texto_integral.pdf"
+sha256_fonte: "e6e98ec2cf952c973611c5ed16bd6294092e1f565862ac8dab908a97fadd2988"
+sha256_texto: "d528a0bd08f814ff6e72f4f942163a27566548ae6b16d703820fa4d27372d038"
+baixado_em: "2026-10-22"
+---
+
+# Lei Ordinária nº 1.508, de 06 de agosto de 1979
+
+LEI N.: 01508
+
+AUTORIZA CONVENIO COM CEAPS, DA SECRETARIA DE ESTADO DO TRABALHO E ACAO SOCIAL.
+
+O POVO DE DIVINOPOLIS, POR SEUS REPRESENTANTES LEGAIS, DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+ART.1 - FICA APROVADO O CONVENIO PROPOSTO AO MUNICIPIO PELO CONSORCIO DE ENTIDADES DE ASSISTENCIA E PROMOCAO SOCIAL (CEAPS) - DA SECRETARIA DE ESTADO DO TRABALHO E ACAO SOCIAL.
+
+ART.2 - REVOGAM-SE AS DISPOSICOES EM CONTRARIO, ENTRANDO ESTA LEI EM VIGOR NA DATA DE SUA PUBLICACAO.
+
+PREFEITURA MUNICIPAL DE DIVINOPOLIS, 06 DE AGOSTO DE 1979.
+
+ASSINA: FABIO BOTELHO NOTINI - PREFEITO MUNICIPAL PUBLICACAO: JORNAL PARTICIPACAO - N.42 DE 13/09/1979
+
